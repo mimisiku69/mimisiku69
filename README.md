@@ -9,7 +9,7 @@ Mich begeistert, was KI heute schon möglich macht. Diese Begeisterung gebe ich 
 | Projekt | Worum es geht |
 |---|---|
 | [Fallstudie: KI-Assistent für einen Software-Support](https://github.com/mimisiku69/fallstudie-support-assistent) | Aus einem 600-seitigen Produkthandbuch und transkribierten Schulungen wird ein Assistent, den das Support-Team in normaler Sprache fragt. Mit eigener Web-Oberfläche und Schulung des Teams. |
-| [Lehrbeispiele](https://github.com/mimisiku69/ki-erklaerseiten) | Interaktive Seiten für Trainings: Matroschka-Prinzip der KI, Overfitting und Fehlermatrix zum Ausprobieren, dazu ein Zoom-Rundgang zur KI-Plattform Langdock. [Live ansehen](https://mimisiku69.github.io/ki-erklaerseiten/) |
+| [Lehrbeispiele](https://mimisiku69.github.io/ki-erklaerseiten/) | Interaktive Seiten für Trainings: Matroschka-Prinzip der KI, Overfitting und Fehlermatrix zum Ausprobieren, dazu ein Zoom-Rundgang zur KI-Plattform Langdock. [Live ansehen](https://mimisiku69.github.io/ki-erklaerseiten/) |
 
 ### Menschen mitnehmen
 
